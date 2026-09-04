@@ -125,18 +125,6 @@ python -m insar_unwrapping --input-source raw
 .venv\Scripts\python.exe -m pytest
 ```
 
-## Upload to GitHub
-
-```powershell
-git init
-git add .
-git commit -m "Initial release: InSAR phase filtering"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/insar-filtering.git
-git push -u origin main
-```
-
-`Data`, `OUTPUT`, binary rasters, diagnostic arrays, caches, and virtual environments are excluded by `.gitignore`.
 
 ## References
 
